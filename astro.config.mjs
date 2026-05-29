@@ -5,6 +5,9 @@ import mdx from '@astrojs/mdx';
 export default defineConfig({
   site: 'https://kirogluciftligi.com',
   trailingSlash: 'ignore',
+  redirects: {
+    '/urunler': '/',
+  },
   integrations: [
     sitemap({
       filter: (page) => !page.includes('/qr'),
